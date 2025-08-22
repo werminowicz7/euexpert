@@ -1,1 +1,5 @@
-
+{
+  "name": "rss-proxy",
+  "private": true,
+  "type": "module"
+}
